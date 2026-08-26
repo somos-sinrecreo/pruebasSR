@@ -1,0 +1,37 @@
+SIN RECREO · LITERAL
+====================
+
+Esta carpeta contiene la versión limpia de la tienda con la nueva experiencia LITERAL.
+No incluye las copias históricas de index que estaban en el ZIP original.
+
+ARCHIVOS
+- index.html  → tienda pública + experiencia LITERAL
+- admin.html  → administración + carga LITERAL
+- CNAME       → dominio existente
+
+PRIMER USO
+1. Subí/reemplazá index.html y admin.html en tu proyecto.
+2. Entrá al admin con tu usuario habitual.
+3. En Productos, tocá una sola vez “Preparar LITERAL”.
+   Esto crea/actualiza:
+   - LITERAL · DISCOS
+   - LITERAL · CINE
+4. Tocá “Nueva LITERAL”.
+5. Elegí Disco o Película.
+6. Completá:
+   - Título = nombre del disco o película
+   - Artista / Director
+   - Año
+   - Precio, corte, destacado y estado
+7. Imágenes recomendadas:
+   - Imagen 1: tapa o póster
+   - Imagen 2: mockup de la remera
+   - Imagen 3: detalle de la estampa
+8. Guardá normalmente.
+
+IMPORTANTE
+- No requiere una migración nueva de Supabase.
+- LITERAL usa las tablas y el checkout que ya tenía la tienda.
+- Las dos cápsulas LITERAL no se muestran como cápsulas comunes: el index las reúne en su propia experiencia.
+- El buscador de LITERAL busca por título, artista/director, año y SKU.
+- La sección incluye Discos/Películas, búsqueda, “Sorprendeme” y CTA para pedir una portada que no esté cargada.
